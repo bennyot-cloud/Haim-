@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maserati Timepieces | יוקרה איטלקית</title>
+    <link href="https://fonts.googleapis.com/css2?family=Assistant:wght@300;400;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --gold: #c5a059;
+            --dark: #0a0a0a;
+            --light: #f4f4f4;
+            --gray: #222;
+        }
+
+        body {
+            font-family: 'Assistant', sans-serif;
+            margin: 0;
+            background-color: var(--dark);
+            color: white;
+            line-height: 1.6;
+        }
+
+        /* Hero Section */
+        header {
+            height: 80vh;
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), 
+                        url('https://images.unsplash.com/photo-1523170335258-f5ed11844a49?auto=format&fit=crop&q=80&w=1920') center/cover;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 20px;
+        }
+
+        header h1 {
+            font-size: 4rem;
+            margin-bottom: 10px;
+            letter-spacing: 5px;
+            text-transform: uppercase;
+        }
+
+        header p {
+            font-size: 1.5rem;
+            color: var(--gold);
+        }
+
+        /* Gallery Section */
+        .gallery {
+            padding: 50px 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+
+        .gallery-item {
+            position: relative;
+            overflow: hidden;
+            border: 1px solid var(--gray);
+            border-radius: 5px;
+            transition: transform 0.3s ease;
+        }
+
+        .gallery-item:hover {
+            transform: scale(1.03);
+            border-color: var(--gold);
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 400px;
+            object-fit: cover;
+            display: block;
+        }
+
+        .item-desc {
+            padding: 15px;
+            background: var(--gray);
+            text-align: center;
+        }
+
+        /* Lead Form Section */
+        .lead-section {
+            background-color: #111;
+            padding: 80px 20px;
+            text-align: center;
+        }
+
+        .form-container {
+            max-width: 500px;
+            margin: 0 auto;
+            background: #1a1a1a;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+            border-top: 4px solid var(--gold);
+        }
+
+        .form-container h2 {
+            margin-top: 0;
+            color: var(--gold);
+        }
+
+        input, select {
+            width: 100%;
+            padding: 12px;
+            margin: 10px 0;
+            background: #222;
+            border: 1px solid #444;
+            color: white;
+            border-radius: 5px;
+            box-sizing: border-box;
+        }
+
+        button {
+            width: 100%;
+            padding: 15px;
+            background-color: var(--gold);
+            border: none;
+            color: black;
+            font-weight: bold;
+            font-size: 1.1rem;
+            cursor: pointer;
+            border-radius: 5px;
+            transition: background 0.3s;
+            margin-top: 10px;
+        }
+
+        button:hover {
+            background-color: #e2b86a;
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px;
+            font-size: 0.9rem;
+            color: #666;
+        }
+
+        @media (max-width: 768px) {
+            header h1 { font-size: 2.5rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>MASERATI</h1>
+        <p>דיוק איטלקי. עוצמה בלתי מתפשרת.</p>
+    </header>
+
+    <section class="gallery">
+        <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1542496658-e33a6d0d50f6?auto=format&fit=crop&q=80&w=600" alt="Maserati Watch 1">
+            <div class="item-desc">קולקציית TRAGUARDO</div>
+        </div>
+        <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1524592094714-0f0654e20314?auto=format&fit=crop&q=80&w=600" alt="Maserati Watch 2">
+            <div class="item-desc">קולקציית POTENZA</div>
+        </div>
+        <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1614164185128-e4ec99c436d7?auto=format&fit=crop&q=80&w=600" alt="Maserati Watch 3">
+            <div class="item-desc">מהדורה מוגבלת - GT</div>
+        </div>
+    </section>
+
+    <section class="lead-section">
+        <div class="form-container">
+            <h2>הצטרפו למועדון הלקוחות</h2>
+            <p>השאירו פרטים לקבלת קטלוג 2026 והטבות בלעדיות</p>
+            <form id="leadForm">
+                <input type="text" placeholder="שם מלא" required>
+                <input type="email" placeholder="אימייל" required>
+                <input type="tel" placeholder="טלפון" required>
+                <select>
+                    <option value="" disabled selected>דגם מועדף</option>
+                    <option value="potenza">Potenza</option>
+                    <option value="traguardo">Traguardo</option>
+                    <option value="sfida">Sfida</option>
+                </select>
+                <button type="submit">שלח פרטים</button>
+            </form>
+            <div id="thankYou" style="display:none; color: var(--gold); margin-top: 20px;">
+                תודה! ניצור איתך קשר בהקדם.
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        &copy; 2026 Maserati Watches Israel. כל הזכויות שמורות.
+    </footer>
+
+    <script>
+        document.getElementById('leadForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            this.style.display = 'none';
+            document.getElementById('thankYou').style.display = 'block';
+        });
+    </script>
+
+</body>
+</html>
